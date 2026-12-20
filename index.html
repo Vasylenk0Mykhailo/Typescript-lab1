@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Практична робота з TypeScript: Enum, типізація та обробка подій DOM."
+    />
+    <title>Практична робота — TypeScript</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./dist/main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-container">
+      <section class="card" aria-labelledby="page-title">
+        <p class="eyebrow">Практична робота №1</p>
+        <h1 id="page-title">Знайомство з TypeScript</h1>
+        <p class="intro">
+          Заповни дані, обери колір сторінки та натисни кнопку, щоб отримати
+          персональне привітання.
+        </p>
+
+        <form id="greeting-form" class="form-grid">
+          <div class="field">
+            <label for="user-name">Ім’я</label>
+            <input
+              id="user-name"
+              name="name"
+              type="text"
+              placeholder="Наприклад, Аліна"
+              autocomplete="given-name"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="user-age">Вік</label>
+            <input
+              id="user-age"
+              name="age"
+              type="number"
+              min="0"
+              step="1"
+              placeholder="22"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="user-hobby">Хобі</label>
+            <input
+              id="user-hobby"
+              name="hobby"
+              type="text"
+              placeholder="Наприклад, фотографія"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="hobby-experience">Років досвіду у хобі</label>
+            <input
+              id="hobby-experience"
+              name="experience"
+              type="number"
+              step="1"
+              value="0"
+              required
+            />
+          </div>
+
+          <div class="field field-full">
+            <label for="page-color">Колір фону сторінки</label>
+            <select id="page-color" name="pageColor">
+              <option value="lightgray">Світло-сірий</option>
+              <option value="lightblue">Блакитний</option>
+              <option value="lightgreen">Світло-зелений</option>
+            </select>
+          </div>
+
+          <button id="greet-button" class="primary-button field-full" type="button">
+            Створити привітання
+          </button>
+        </form>
+      </section>
+
+      <section id="result" class="card result-card" aria-live="polite" aria-labelledby="result-title">
+        <h2 id="result-title">Результат</h2>
+        <p class="result-placeholder">
+          Тут з’явиться привітання та список значень Enum.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
