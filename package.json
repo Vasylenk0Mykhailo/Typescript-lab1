@@ -1,0 +1,13 @@
+{
+  "name": "typescript-lab1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Практична робота з TypeScript: enum, типізація, DOM та події",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
